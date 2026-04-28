@@ -1,0 +1,310 @@
+District_Name,Soil_color,Nitrogen,Phosphorus,Potassium,pH,Rainfall,Temperature,Crop,Fertilizer,Link
+Kolhapur,Medium Brown,20,15,20,5.5,700,25,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Kolhapur,Medium Brown,25,15,20,5.5,700,25,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Kolhapur,Medium Brown,30,15,20,5.5,700,25,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Kolhapur,Medium Brown,20,20,25,6.0,800,30,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Kolhapur,Medium Brown,25,20,25,6.0,800,30,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Kolhapur,Medium Brown,30,20,25,6.0,800,30,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Kolhapur,Medium Brown,20,15,25,6.5,900,25,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Kolhapur,Medium Brown,25,15,25,6.5,900,25,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Kolhapur,Medium Brown,30,15,25,6.5,900,25,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Kolhapur,Medium Brown,20,20,20,5.5,1000,30,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Kolhapur,Medium Brown,25,20,20,5.5,1000,30,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Kolhapur,Medium Brown,30,20,20,5.5,1000,30,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Kolhapur,Medium Brown,25,20,30,6.0,700,25,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Kolhapur,Medium Brown,30,20,30,6.0,700,25,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Kolhapur,Medium Brown,35,20,30,6.0,700,25,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Kolhapur,Medium Brown,25,25,35,6.5,800,30,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Kolhapur,Medium Brown,30,25,35,6.5,800,30,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Kolhapur,Medium Brown,35,25,35,6.5,800,30,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Kolhapur,Medium Brown,25,30,40,5.5,900,25,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Kolhapur,Medium Brown,30,30,40,5.5,900,25,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Kolhapur,Medium Brown,35,30,40,5.5,900,25,RICE,50:26:26 NPK,https://youtu.be/jvixDVYRMDs
+Kolhapur,Medium Brown,25,20,35,6.0,1000,30,RICE,50:26:26 NPK,https://youtu.be/jvixDVYRMDs
+Kolhapur,Medium Brown,30,20,35,6.0,1000,30,RICE,50:26:26 NPK,https://youtu.be/jvixDVYRMDs
+Kolhapur,Medium Brown,35,20,35,6.0,1000,30,RICE,50:26:26 NPK,https://youtu.be/jvixDVYRMDs
+Kolhapur,Medium Brown,25,25,40,6.5,700,25,RICE,50:26:26 NPK,https://youtu.be/jvixDVYRMDs
+Kolhapur,Medium Brown,30,25,40,6.5,700,25,RICE,50:26:26 NPK,https://youtu.be/jvixDVYRMDs
+Kolhapur,Medium Brown,35,25,40,6.5,700,25,RICE,50:26:26 NPK,https://youtu.be/jvixDVYRMDs
+Kolhapur,Medium Brown,25,30,30,5.5,800,30,RICE,50:26:26 NPK,https://youtu.be/jvixDVYRMDs
+Kolhapur,Medium Brown,30,30,30,5.5,800,30,RICE,50:26:26 NPK,https://youtu.be/jvixDVYRMDs
+Kolhapur,Medium Brown,35,30,30,5.5,800,30,RICE,50:26:26 NPK,https://youtu.be/jvixDVYRMDs
+Kolhapur,Medium Brown,25,20,40,6.0,900,25,RICE,50:26:26 NPK,https://youtu.be/jvixDVYRMDs
+Kolhapur,Medium Brown,30,20,40,6.0,900,25,RICE,50:26:26 NPK,https://youtu.be/jvixDVYRMDs
+Kolhapur,Medium Brown,35,20,40,6.0,900,25,RICE,50:26:26 NPK,https://youtu.be/jvixDVYRMDs
+Kolhapur,Medium Brown,25,25,30,6.5,1000,30,RICE,50:26:26 NPK,https://youtu.be/jvixDVYRMDs
+Kolhapur,Medium Brown,30,25,30,6.5,1000,30,RICE,50:26:26 NPK,https://youtu.be/jvixDVYRMDs
+Kolhapur,Medium Brown,35,25,30,6.5,1000,30,RICE,50:26:26 NPK,https://youtu.be/jvixDVYRMDs
+Kolhapur,Medium Brown,25,30,35,5.5,700,25,RICE,50:26:26 NPK,https://youtu.be/jvixDVYRMDs
+Kolhapur,Medium Brown,30,30,35,5.5,700,25,RICE,50:26:26 NPK,https://youtu.be/jvixDVYRMDs
+Kolhapur,Medium Brown,35,30,35,5.5,700,25,RICE,50:26:26 NPK,https://youtu.be/jvixDVYRMDs
+Satara,Red,80,40,40,6.0,1000,25,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Satara,Red,85,40,40,6.0,1000,25,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Satara,Red,90,40,40,6.0,1000,25,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Satara,Red,95,40,40,6.0,1000,25,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Satara,Red,100,40,40,6.0,1000,25,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Satara,Red,105,40,40,6.0,1000,25,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Satara,Red,110,40,40,6.0,1000,25,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Satara,Red,115,40,40,6.0,1000,25,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Satara,Red,120,40,40,6.0,1000,25,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Satara,Red,80,45,45,6.5,1100,30,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Satara,Red,85,45,45,6.5,1100,30,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Satara,Red,90,45,45,6.5,1100,30,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Satara,Red,95,45,45,6.5,1100,30,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Satara,Red,100,45,45,6.5,1100,30,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Satara,Red,105,45,45,6.5,1100,30,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Satara,Red,110,45,45,6.5,1100,30,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Satara,Red,115,45,45,6.5,1100,30,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Satara,Red,120,45,45,6.5,1100,30,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Satara,Red,80,50,50,7.0,1200,35,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Satara,Red,85,50,50,7.0,1200,35,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Satara,Red,90,50,50,7.0,1200,35,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Satara,Red,95,50,50,7.0,1200,35,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Satara,Red,100,50,50,7.0,1200,35,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Satara,Red,105,50,50,7.0,1200,35,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Satara,Red,110,50,50,7.0,1200,35,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Satara,Red,115,50,50,7.0,1200,35,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Satara,Red,120,50,50,7.0,1200,35,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Satara,Red,80,55,55,7.5,1300,25,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Satara,Red,85,55,55,7.5,1300,25,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Satara,Red,90,55,55,7.5,1300,25,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Satara,Red,95,55,55,7.5,1300,25,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Satara,Red,100,55,55,7.5,1300,25,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Satara,Red,105,55,55,7.5,1300,25,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Satara,Red,110,55,55,7.5,1300,25,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Satara,Red,115,55,55,7.5,1300,25,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Satara,Red,120,55,55,7.5,1300,25,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Satara,Red,80,60,60,6.0,1400,30,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Satara,Red,85,60,60,6.0,1400,30,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Satara,Red,90,60,60,6.0,1400,30,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Satara,Red,95,60,60,6.0,1400,30,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Satara,Red,100,60,60,6.0,1400,30,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Satara,Red,105,60,60,6.0,1400,30,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Satara,Red,110,60,60,6.0,1400,30,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Satara,Red,115,60,60,6.0,1400,30,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Satara,Red,120,60,60,6.0,1400,30,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Satara,Red,80,40,45,6.5,1500,35,RICE,50:26:26 NPK,https://youtu.be/jvixDVYRMDs
+Satara,Red,85,40,45,6.5,1500,35,RICE,50:26:26 NPK,https://youtu.be/jvixDVYRMDs
+Satara,Red,90,40,45,6.5,1500,35,RICE,50:26:26 NPK,https://youtu.be/jvixDVYRMDs
+Satara,Red,95,40,45,6.5,1500,35,RICE,50:26:26 NPK,https://youtu.be/jvixDVYRMDs
+Satara,Red,100,40,45,6.5,1500,35,RICE,50:26:26 NPK,https://youtu.be/jvixDVYRMDs
+Satara,Red,105,40,45,6.5,1500,35,RICE,50:26:26 NPK,https://youtu.be/jvixDVYRMDs
+Satara,Red,110,40,45,6.5,1500,35,RICE,50:26:26 NPK,https://youtu.be/jvixDVYRMDs
+Satara,Red,115,40,45,6.5,1500,35,RICE,50:26:26 NPK,https://youtu.be/jvixDVYRMDs
+Satara,Red,120,40,45,6.5,1500,35,RICE,50:26:26 NPK,https://youtu.be/jvixDVYRMDs
+Satara,Red,80,45,50,7.0,1000,25,RICE,50:26:26 NPK,https://youtu.be/jvixDVYRMDs
+Satara,Red,85,45,50,7.0,1000,25,RICE,50:26:26 NPK,https://youtu.be/jvixDVYRMDs
+Satara,Red,90,45,50,7.0,1000,25,RICE,50:26:26 NPK,https://youtu.be/jvixDVYRMDs
+Satara,Red,95,45,50,7.0,1000,25,RICE,50:26:26 NPK,https://youtu.be/jvixDVYRMDs
+Satara,Red,100,45,50,7.0,1000,25,RICE,50:26:26 NPK,https://youtu.be/jvixDVYRMDs
+Satara,Red,105,45,50,7.0,1000,25,RICE,50:26:26 NPK,https://youtu.be/jvixDVYRMDs
+Satara,Red,110,45,50,7.0,1000,25,RICE,50:26:26 NPK,https://youtu.be/jvixDVYRMDs
+Satara,Red,115,45,50,7.0,1000,25,RICE,50:26:26 NPK,https://youtu.be/jvixDVYRMDs
+Satara,Red,120,45,50,7.0,1000,25,RICE,50:26:26 NPK,https://youtu.be/jvixDVYRMDs
+Satara,Red,80,50,55,7.5,1100,30,RICE,50:26:26 NPK,https://youtu.be/jvixDVYRMDs
+Satara,Red,85,50,55,7.5,1100,30,RICE,50:26:26 NPK,https://youtu.be/jvixDVYRMDs
+Satara,Red,90,50,55,7.5,1100,30,RICE,50:26:26 NPK,https://youtu.be/jvixDVYRMDs
+Satara,Red,95,50,55,7.5,1100,30,RICE,50:26:26 NPK,https://youtu.be/jvixDVYRMDs
+Satara,Red,100,50,55,7.5,1100,30,RICE,50:26:26 NPK,https://youtu.be/jvixDVYRMDs
+Satara,Red,105,50,55,7.5,1100,30,RICE,50:26:26 NPK,https://youtu.be/jvixDVYRMDs
+Satara,Red,110,50,55,7.5,1100,30,RICE,50:26:26 NPK,https://youtu.be/jvixDVYRMDs
+Satara,Red,115,50,55,7.5,1100,30,RICE,50:26:26 NPK,https://youtu.be/jvixDVYRMDs
+Satara,Red,120,50,55,7.5,1100,30,RICE,50:26:26 NPK,https://youtu.be/jvixDVYRMDs
+Satara,Red,80,55,60,6.0,1200,35,RICE,50:26:26 NPK,https://youtu.be/jvixDVYRMDs
+Satara,Red,85,55,60,6.0,1200,35,RICE,50:26:26 NPK,https://youtu.be/jvixDVYRMDs
+Satara,Red,90,55,60,6.0,1200,35,RICE,50:26:26 NPK,https://youtu.be/jvixDVYRMDs
+Satara,Red,95,55,60,6.0,1200,35,RICE,50:26:26 NPK,https://youtu.be/jvixDVYRMDs
+Satara,Red,100,55,60,6.0,1200,35,RICE,50:26:26 NPK,https://youtu.be/jvixDVYRMDs
+Satara,Red,105,55,60,6.0,1200,35,RICE,50:26:26 NPK,https://youtu.be/jvixDVYRMDs
+Satara,Red,110,55,60,6.0,1200,35,RICE,50:26:26 NPK,https://youtu.be/jvixDVYRMDs
+Satara,Red,115,55,60,6.0,1200,35,RICE,50:26:26 NPK,https://youtu.be/jvixDVYRMDs
+Satara,Red,120,55,60,6.0,1200,35,RICE,50:26:26 NPK,https://youtu.be/jvixDVYRMDs
+Satara,Red,80,60,40,6.5,1300,25,RICE,50:26:26 NPK,https://youtu.be/jvixDVYRMDs
+Satara,Red,85,60,40,6.5,1300,25,RICE,50:26:26 NPK,https://youtu.be/jvixDVYRMDs
+Satara,Red,90,60,40,6.5,1300,25,RICE,50:26:26 NPK,https://youtu.be/jvixDVYRMDs
+Satara,Red,95,60,40,6.5,1300,25,RICE,50:26:26 NPK,https://youtu.be/jvixDVYRMDs
+Satara,Red,100,60,40,6.5,1300,25,RICE,50:26:26 NPK,https://youtu.be/jvixDVYRMDs
+Satara,Red,105,60,40,6.5,1300,25,RICE,50:26:26 NPK,https://youtu.be/jvixDVYRMDs
+Satara,Red,110,60,40,6.5,1300,25,RICE,50:26:26 NPK,https://youtu.be/jvixDVYRMDs
+Satara,Red,115,60,40,6.5,1300,25,RICE,50:26:26 NPK,https://youtu.be/jvixDVYRMDs
+Satara,Red,120,60,40,6.5,1300,25,RICE,50:26:26 NPK,https://youtu.be/jvixDVYRMDs
+Satara,Red,80,40,50,7.0,1400,30,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Satara,Red,85,40,50,7.0,1400,30,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Satara,Red,90,40,50,7.0,1400,30,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Satara,Red,95,40,50,7.0,1400,30,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Satara,Red,100,40,50,7.0,1400,30,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Satara,Red,105,40,50,7.0,1400,30,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Satara,Red,110,40,50,7.0,1400,30,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Satara,Red,115,40,50,7.0,1400,30,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Satara,Red,120,40,50,7.0,1400,30,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Satara,Red,80,45,55,7.5,1500,35,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Satara,Red,85,45,55,7.5,1500,35,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Satara,Red,90,45,55,7.5,1500,35,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Satara,Red,95,45,55,7.5,1500,35,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Satara,Red,100,45,55,7.5,1500,35,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Satara,Red,105,45,55,7.5,1500,35,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Satara,Red,110,45,55,7.5,1500,35,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Satara,Red,115,45,55,7.5,1500,35,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Satara,Red,120,45,55,7.5,1500,35,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Satara,Red,80,50,60,6.0,1000,25,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Satara,Red,85,50,60,6.0,1000,25,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Satara,Red,90,50,60,6.0,1000,25,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Satara,Red,95,50,60,6.0,1000,25,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Satara,Red,100,50,60,6.0,1000,25,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Satara,Red,105,50,60,6.0,1000,25,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Satara,Red,110,50,60,6.0,1000,25,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Satara,Red,115,50,60,6.0,1000,25,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Satara,Red,120,50,60,6.0,1000,25,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Satara,Red,80,55,40,6.5,1100,30,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Satara,Red,85,55,40,6.5,1100,30,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Satara,Red,90,55,40,6.5,1100,30,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Satara,Red,95,55,40,6.5,1100,30,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Satara,Red,100,55,40,6.5,1100,30,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Satara,Red,105,55,40,6.5,1100,30,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Satara,Red,110,55,40,6.5,1100,30,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Satara,Red,115,55,40,6.5,1100,30,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Satara,Red,120,55,40,6.5,1100,30,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Satara,Red,80,60,45,7.0,1200,35,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Satara,Red,85,60,45,7.0,1200,35,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Satara,Red,90,60,45,7.0,1200,35,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Satara,Red,95,60,45,7.0,1200,35,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Satara,Red,100,60,45,7.0,1200,35,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Satara,Red,105,60,45,7.0,1200,35,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Satara,Red,110,60,45,7.0,1200,35,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Satara,Red,115,60,45,7.0,1200,35,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Satara,Red,120,60,45,7.0,1200,35,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Satara,Red,80,40,55,7.5,1300,25,RICE,50:26:26 NPK,https://youtu.be/jvixDVYRMDs
+Satara,Red,85,40,55,7.5,1300,25,RICE,50:26:26 NPK,https://youtu.be/jvixDVYRMDs
+Satara,Red,90,40,55,7.5,1300,25,RICE,50:26:26 NPK,https://youtu.be/jvixDVYRMDs
+Satara,Red,95,40,55,7.5,1300,25,RICE,50:26:26 NPK,https://youtu.be/jvixDVYRMDs
+Satara,Red,100,40,55,7.5,1300,25,RICE,50:26:26 NPK,https://youtu.be/jvixDVYRMDs
+Satara,Red,105,40,55,7.5,1300,25,RICE,50:26:26 NPK,https://youtu.be/jvixDVYRMDs
+Satara,Red,110,40,55,7.5,1300,25,RICE,50:26:26 NPK,https://youtu.be/jvixDVYRMDs
+Satara,Red,115,40,55,7.5,1300,25,RICE,50:26:26 NPK,https://youtu.be/jvixDVYRMDs
+Satara,Red,120,40,55,7.5,1300,25,RICE,50:26:26 NPK,https://youtu.be/jvixDVYRMDs
+Satara,Red,80,45,60,6.0,1400,30,RICE,50:26:26 NPK,https://youtu.be/jvixDVYRMDs
+Satara,Red,85,45,60,6.0,1400,30,RICE,50:26:26 NPK,https://youtu.be/jvixDVYRMDs
+Satara,Red,90,45,60,6.0,1400,30,RICE,50:26:26 NPK,https://youtu.be/jvixDVYRMDs
+Satara,Red,95,45,60,6.0,1400,30,RICE,50:26:26 NPK,https://youtu.be/jvixDVYRMDs
+Satara,Red,100,45,60,6.0,1400,30,RICE,50:26:26 NPK,https://youtu.be/jvixDVYRMDs
+Satara,Red,105,45,60,6.0,1400,30,RICE,50:26:26 NPK,https://youtu.be/jvixDVYRMDs
+Satara,Red,110,45,60,6.0,1400,30,RICE,50:26:26 NPK,https://youtu.be/jvixDVYRMDs
+Satara,Red,115,45,60,6.0,1400,30,RICE,50:26:26 NPK,https://youtu.be/jvixDVYRMDs
+Satara,Red,120,45,60,6.0,1400,30,RICE,50:26:26 NPK,https://youtu.be/jvixDVYRMDs
+Satara,Red,80,50,40,6.5,1500,35,RICE,50:26:26 NPK,https://youtu.be/jvixDVYRMDs
+Satara,Red,85,50,40,6.5,1500,35,RICE,50:26:26 NPK,https://youtu.be/jvixDVYRMDs
+Satara,Red,90,50,40,6.5,1500,35,RICE,50:26:26 NPK,https://youtu.be/jvixDVYRMDs
+Satara,Red,95,50,40,6.5,1500,35,RICE,50:26:26 NPK,https://youtu.be/jvixDVYRMDs
+Satara,Red,100,50,40,6.5,1500,35,RICE,50:26:26 NPK,https://youtu.be/jvixDVYRMDs
+Satara,Red,105,50,40,6.5,1500,35,RICE,50:26:26 NPK,https://youtu.be/jvixDVYRMDs
+Satara,Red,110,50,40,6.5,1500,35,RICE,50:26:26 NPK,https://youtu.be/jvixDVYRMDs
+Satara,Red,115,50,40,6.5,1500,35,RICE,50:26:26 NPK,https://youtu.be/jvixDVYRMDs
+Satara,Red,120,50,40,6.5,1500,35,RICE,50:26:26 NPK,https://youtu.be/jvixDVYRMDs
+Satara,Red,80,55,45,7.0,1000,25,RICE,50:26:26 NPK,https://youtu.be/jvixDVYRMDs
+Satara,Red,85,55,45,7.0,1000,25,RICE,50:26:26 NPK,https://youtu.be/jvixDVYRMDs
+Satara,Red,90,55,45,7.0,1000,25,RICE,50:26:26 NPK,https://youtu.be/jvixDVYRMDs
+Satara,Red,95,55,45,7.0,1000,25,RICE,50:26:26 NPK,https://youtu.be/jvixDVYRMDs
+Satara,Red,100,55,45,7.0,1000,25,RICE,50:26:26 NPK,https://youtu.be/jvixDVYRMDs
+Satara,Red,105,55,45,7.0,1000,25,RICE,50:26:26 NPK,https://youtu.be/jvixDVYRMDs
+Satara,Red,110,55,45,7.0,1000,25,RICE,50:26:26 NPK,https://youtu.be/jvixDVYRMDs
+Satara,Red,115,55,45,7.0,1000,25,RICE,50:26:26 NPK,https://youtu.be/jvixDVYRMDs
+Satara,Red,120,55,45,7.0,1000,25,RICE,50:26:26 NPK,https://youtu.be/jvixDVYRMDs
+Satara,Red,80,60,50,7.5,1100,30,RICE,50:26:26 NPK,https://youtu.be/jvixDVYRMDs
+Satara,Red,85,60,50,7.5,1100,30,RICE,50:26:26 NPK,https://youtu.be/jvixDVYRMDs
+Satara,Red,90,60,50,7.5,1100,30,RICE,50:26:26 NPK,https://youtu.be/jvixDVYRMDs
+Satara,Red,95,60,50,7.5,1100,30,RICE,50:26:26 NPK,https://youtu.be/jvixDVYRMDs
+Satara,Red,100,60,50,7.5,1100,30,RICE,50:26:26 NPK,https://youtu.be/jvixDVYRMDs
+Satara,Red,105,60,50,7.5,1100,30,RICE,50:26:26 NPK,https://youtu.be/jvixDVYRMDs
+Satara,Red,110,60,50,7.5,1100,30,RICE,50:26:26 NPK,https://youtu.be/jvixDVYRMDs
+Satara,Red,115,60,50,7.5,1100,30,RICE,50:26:26 NPK,https://youtu.be/jvixDVYRMDs
+Satara,Red,120,60,50,7.5,1100,30,RICE,50:26:26 NPK,https://youtu.be/jvixDVYRMDs
+Satara,Red,80,40,60,6.0,1200,35,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Satara,Red,85,40,60,6.0,1200,35,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Satara,Red,90,40,60,6.0,1200,35,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Satara,Red,95,40,60,6.0,1200,35,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Satara,Red,100,40,60,6.0,1200,35,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Satara,Red,105,40,60,6.0,1200,35,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Satara,Red,110,40,60,6.0,1200,35,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Satara,Red,115,40,60,6.0,1200,35,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Satara,Red,120,40,60,6.0,1200,35,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Satara,Red,80,45,40,6.5,1300,25,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Satara,Red,85,45,40,6.5,1300,25,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Satara,Red,90,45,40,6.5,1300,25,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Satara,Red,95,45,40,6.5,1300,25,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Satara,Red,100,45,40,6.5,1300,25,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Satara,Red,105,45,40,6.5,1300,25,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Satara,Red,110,45,40,6.5,1300,25,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Satara,Red,115,45,40,6.5,1300,25,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Satara,Red,120,45,40,6.5,1300,25,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Satara,Red,80,50,45,7.0,1400,30,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Satara,Red,85,50,45,7.0,1400,30,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Satara,Red,90,50,45,7.0,1400,30,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Satara,Red,95,50,45,7.0,1400,30,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Satara,Red,100,50,45,7.0,1400,30,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Satara,Red,105,50,45,7.0,1400,30,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Satara,Red,110,50,45,7.0,1400,30,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Satara,Red,115,50,45,7.0,1400,30,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Satara,Red,120,50,45,7.0,1400,30,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Satara,Red,80,55,50,7.5,1500,35,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Satara,Red,85,55,50,7.5,1500,35,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Satara,Red,90,55,50,7.5,1500,35,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Satara,Red,95,55,50,7.5,1500,35,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Satara,Red,100,55,50,7.5,1500,35,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Satara,Red,105,55,50,7.5,1500,35,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Satara,Red,110,55,50,7.5,1500,35,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Satara,Red,115,55,50,7.5,1500,35,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Satara,Red,120,55,50,7.5,1500,35,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Satara,Red,80,60,55,6.0,1000,20,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Satara,Red,85,60,55,6.0,1000,20,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Satara,Red,90,60,55,6.0,1000,20,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Satara,Red,95,60,55,6.0,1000,20,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Satara,Red,100,60,55,6.0,1000,20,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Satara,Red,105,60,55,6.0,1000,20,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Satara,Red,110,60,55,6.0,1000,20,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Satara,Red,115,60,55,6.0,1000,20,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Satara,Red,120,60,55,6.0,1000,20,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Pune,Black,100,50,50,5.5,700,35,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Pune,Black,105,50,50,5.5,700,35,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Pune,Black,110,50,50,5.5,700,35,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Pune,Black,115,50,50,5.5,700,35,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Pune,Black,120,50,50,5.5,700,35,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Pune,Black,100,55,55,6.0,800,40,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Pune,Black,105,55,55,6.0,800,40,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Pune,Black,110,55,55,6.0,800,40,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Pune,Black,115,55,55,6.0,800,40,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Pune,Black,120,55,55,6.0,800,40,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Pune,Black,100,60,60,6.5,900,35,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Pune,Black,105,60,60,6.5,900,35,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Pune,Black,110,60,60,6.5,900,35,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Pune,Black,115,60,60,6.5,900,35,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Pune,Black,120,60,60,6.5,900,35,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Pune,Black,100,50,55,5.5,700,40,RICE,50:26:26 NPK,https://youtu.be/jvixDVYRMDs
+Pune,Black,105,50,55,5.5,700,40,RICE,50:26:26 NPK,https://youtu.be/jvixDVYRMDs
+Pune,Black,110,50,55,5.5,700,40,RICE,50:26:26 NPK,https://youtu.be/jvixDVYRMDs
+Pune,Black,115,50,55,5.5,700,40,RICE,50:26:26 NPK,https://youtu.be/jvixDVYRMDs
+Pune,Black,120,50,55,5.5,700,40,RICE,50:26:26 NPK,https://youtu.be/jvixDVYRMDs
+Pune,Black,100,55,60,6.0,800,35,RICE,50:26:26 NPK,https://youtu.be/jvixDVYRMDs
+Pune,Black,105,55,60,6.0,800,35,RICE,50:26:26 NPK,https://youtu.be/jvixDVYRMDs
+Pune,Black,110,55,60,6.0,800,35,RICE,50:26:26 NPK,https://youtu.be/jvixDVYRMDs
+Pune,Black,115,55,60,6.0,800,35,RICE,50:26:26 NPK,https://youtu.be/jvixDVYRMDs
+Pune,Black,120,55,60,6.0,800,35,RICE,50:26:26 NPK,https://youtu.be/jvixDVYRMDs
+Pune,Black,100,60,50,6.5,900,40,RICE,50:26:26 NPK,https://youtu.be/jvixDVYRMDs
+Pune,Black,105,60,50,6.5,900,40,RICE,50:26:26 NPK,https://youtu.be/jvixDVYRMDs
+Pune,Black,110,60,50,6.5,900,40,RICE,50:26:26 NPK,https://youtu.be/jvixDVYRMDs
+Pune,Black,115,60,50,6.5,900,40,RICE,50:26:26 NPK,https://youtu.be/jvixDVYRMDs
+Pune,Black,120,60,50,6.5,900,40,RICE,50:26:26 NPK,https://youtu.be/jvixDVYRMDs
+Pune,Black,100,50,60,5.5,700,35,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Pune,Black,105,50,60,5.5,700,35,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Pune,Black,110,50,60,5.5,700,35,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Pune,Black,115,50,60,5.5,700,35,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Pune,Black,120,50,60,5.5,700,35,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Pune,Black,100,55,50,6.0,800,40,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Pune,Black,105,55,50,6.0,800,40,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Pune,Black,110,55,50,6.0,800,40,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Pune,Black,115,55,50,6.0,800,40,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Pune,Black,120,55,50,6.0,800,40,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Pune,Black,100,60,55,6.5,900,35,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Pune,Black,105,60,55,6.5,900,35,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Pune,Black,110,60,55,6.5,900,35,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Pune,Black,115,60,55,6.5,900,35,RICE,Urea,https://youtu.be/jvixDVYRMDs
+Pune,Black,120,60,55,6.5,900,35,RICE,Urea,https://youtu.be/jvixDVYRMDs

@@ -203,7 +203,7 @@ export default function Weather() {
                 : "bg-white/10 text-white hover:bg-white/20"
             }`}
           >
-            10-Day Forecast
+            5-Day Forecast
           </button>
         </div>
 

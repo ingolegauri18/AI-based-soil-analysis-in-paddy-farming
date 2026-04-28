@@ -4,6 +4,11 @@ import Login from "./pages/Login";
 import Signup from "./pages/Signup";
 import Dashboard from "./pages/Dashboard";
 import Weather from "./pages/Weather";
+import Report from "./pages/report";
+import CropRotation from "./pages/croprotation";
+import YieldResult from "./pages/yield_result";
+import YieldPrediction from "./pages/yield"; // only if you decide to keep input page
+import IoTDashboard from "./pages/IoTDashboard";
 
 import SoilForm from "./pages/SoilForm";
 import OrganicFarming from "./pages/OrganicFarming";
@@ -23,7 +28,12 @@ function App() {
         <Route path="/login" element={<Login />} />
         <Route path="/signup" element={<Signup />} />
         <Route path="/dashboard" element={<Dashboard />} />
+        <Route path="/iot-dashboard" element={<IoTDashboard />} />
         <Route path="/weather" element={<Weather />} />
+        <Route path="/report" element={<Report />} />
+        <Route path="/crop-rotation" element={<CropRotation />} />
+        <Route path="/yield" element={<YieldPrediction />} />
+        <Route path="/yield-result" element={<YieldResult />} />
 
         <Route path="/soilform" element={<SoilForm />} />
         <Route path="/organic" element={<OrganicFarming />} />
